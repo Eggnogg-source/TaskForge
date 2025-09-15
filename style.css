@@ -1,0 +1,106 @@
+/* style.css */
+body {
+    font-family: 'Verdana', 'Trebuchet MS', Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    background:
+      radial-gradient(circle at 20% 10%, rgba(176, 90, 255, 0.25), transparent 40%),
+      radial-gradient(circle at 80% 0, rgba(98, 0, 255, 0.25), transparent 35%),
+      #120016 url('https://media.githubusercontent.com/media/iamcco/bangumi/master/assets/noise.png') repeat;
+    background-repeat: no-repeat, no-repeat, repeat;
+    background-size: 120% 120%, 120% 120%, auto;
+    background-position: center top, right top, 0 0;
+    background-attachment: fixed, fixed, fixed;
+    color: #eee7ff;
+    image-rendering: pixelated;
+    }
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 0 20px 0;
+    background: rgba(23, 6, 34, 0.92);
+    border: 2px solid #b42815;
+    border-radius: 6px;
+    box-shadow: 0 0 0 3px #2a0044, 0 0 25px rgba(180, 40, 21, 0.35) inset;
+    }
+
+form {
+    margin-bottom: 20px;
+    }
+
+.title {
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    letter-spacing: 1px;
+    font-size: 40px;
+    color: #d7a2ff;
+    text-shadow: 2px 2px 0 #000, 0 0 14px rgba(215,162,255,0.7);
+    margin: 12px 16px 10px 16px;
+    }
+
+.window-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(180deg, #5b2aa6, #3f1680);
+    border-bottom: 2px solid #b42815;
+    padding: 8px 12px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    }
+.win-dots span { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; background: #d7a2ff; box-shadow: 0 0 6px rgba(215,162,255,0.8); }
+.win-dots span:nth-child(1) { background: #ff6aa7; }
+.win-dots span:nth-child(2) { background: #ffd166; }
+.win-dots span:nth-child(3) { background: #7bdcff; }
+.win-title { font-weight: bold; color: #fff; text-shadow: 1px 1px 0 #000; }
+
+.panel {
+    border: 1px dashed #888;
+    padding: 16px;
+    background: linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.15));
+    }
+
+label { color: #cdb2ff; }
+input[type="text"], textarea, input[type="date"] {
+    width: 100%;
+    background: #1a0e26;
+    border: 1px solid #7b3bf3;
+    color: #eee7ff;
+    padding: 8px;
+    outline: none;
+    box-shadow: 0 0 10px rgba(123,59,243,0.2) inset;
+    }
+
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid #7b3bf3;
+    background: #1b0b2a;
+    color: #d7a2ff;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(123,59,243,0.35);
+    }
+.btn:hover { filter: brightness(1.15); }
+.btn.primary { border-color: #9d4edd; color: #e0b3ff; box-shadow: 0 0 10px rgba(157,78,221,0.35); }
+.btn.danger { border-color: #b42815; color: #ffb3a9; box-shadow: 0 0 10px rgba(180,40,21,0.35); }
+.btn.success { border-color: #7bdcff; color: #caf3ff; box-shadow: 0 0 10px rgba(123,220,255,0.35); }
+
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border: 1px solid #3a185a; padding: 10px; }
+.table th { background: linear-gradient(180deg, #3f1680, #2b0f59); color: #7bdcff; text-transform: uppercase; font-size: 12px; }
+.table tr { transition: background-color .2s ease; }
+.table tr:hover { background-color: rgba(157,78,221,0.08); }
+
+/* Animations */
+.page-fade { opacity: 0; animation: pageFadeIn .7s ease forwards; }
+@keyframes pageFadeIn { from { opacity: 0 } to { opacity: 1 } }
+
+.row-enter { opacity: 0; transform: translateY(6px); }
+.row-enter.row-enter-active { transition: opacity .35s ease, transform .35s ease; opacity: 1; transform: translateY(0); }
+
+.row-exit { opacity: 1; }
+.row-exit.row-exit-active { transition: opacity .35s ease, transform .35s ease; opacity: 0; transform: translateY(-6px); }
+
+.completed { color: #aaff00; text-decoration: line-through; }
